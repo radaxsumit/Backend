@@ -1,0 +1,25 @@
+{
+  "application": [
+    {
+      "id": 1,
+      "company": "Google",
+      "role": "SWE",
+      "Status": "Unemployed",
+      "date": "2026-12-05"
+    },
+    {
+      "id": 2,
+      "company": "Micro",
+      "role": "CEO",
+      "Status": "FUK",
+      "date": "2026-12-05"
+    },
+    {
+      "id": 3,
+      "company": "SpaceX",
+      "role": "Future Engineer",
+      "Status": "LOL",
+      "date": "2026-12-05"
+    }
+  ]
+}
